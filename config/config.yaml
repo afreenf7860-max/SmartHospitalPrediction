@@ -1,0 +1,10 @@
+model:
+  type: RandomForest
+  n_estimators: 150
+  random_state: 42
+
+data:
+  path: data/processed/priority.csv
+
+forecast:
+  days: 7
